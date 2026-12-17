@@ -60,6 +60,7 @@ M.apply_to_config = function(config)
 		k.cmd_to_tmux_prefix("q", "Q"),
 		k.cmd_to_tmux_prefix("T", "B"),
 		k.cmd_to_tmux_prefix("t", "c"),
+		k.cmd_to_tmux_prefix("U", "O"),
 		k.cmd_to_tmux_prefix("W", "x"),
 		k.cmd_to_tmux_prefix("Y", "Y"),
 		k.cmd_to_tmux_prefix("Z", "Z"),
