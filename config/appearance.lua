@@ -4,12 +4,12 @@ local h = require("utils/helpers")
 local M = {}
 
 local mocha_scheme = wezterm.get_builtin_color_schemes()["Catppuccin Mocha"]
-mocha_scheme.ansi[1] = "#111111"
-mocha_scheme.ansi[8] = "#ffffff"
+mocha_scheme.ansi[1] = "#222222"
+mocha_scheme.ansi[8] = "#eeeeee"
 
 local latte_scheme = wezterm.get_builtin_color_schemes()["Catppuccin Latte"]
-latte_scheme.ansi[8] = "#111111"
-latte_scheme.ansi[1] = "#ffffff"
+latte_scheme.ansi[8] = "#222222"
+latte_scheme.ansi[1] = "#eeeeee"
 
 M.apply_to_config = function(config)
 	config.color_schemes = {
